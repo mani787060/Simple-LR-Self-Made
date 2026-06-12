@@ -89,15 +89,16 @@ The dataset contains information about students' CGPA and placement packages, wh
 
 ---
 
-## 🏁 Conclusion
-
-Implementing Simple Linear Regression from scratch helps understand the core concepts behind predictive modeling. By manually calculating the slope and intercept, we gain deeper insight into how machine learning algorithms learn patterns from data.
-
----
-
 ## 💻 Technologies Used
 
 - Python
 - Pandas
 - NumPy
 - Matplotlib
+
+---
+
+## 🏁 Conclusion
+
+Implementing Simple Linear Regression from scratch helps understand the core concepts behind predictive modeling. By manually calculating the slope and intercept, we gain deeper insight into how machine learning algorithms learn patterns from data.
+
