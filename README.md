@@ -327,15 +327,6 @@ The implementation helps move beyond simply using machine learning libraries and
 
 It serves as an important foundation for exploring advanced regression techniques, optimization algorithms, and machine learning model development.
 
-## 👨‍💻 Author
-
-**Mani Ratan**
-
-B.Tech | Computer Science and Engineering (AI & Data Science)
-
-- GitHub: [mani787060](https://github.com/mani787060)
-- LinkedIn: [Mani Ratan](https://linkedin.com/in/mani-ratan-159963289)
-
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+⭐ If you find this project useful, consider giving the repository a star.
